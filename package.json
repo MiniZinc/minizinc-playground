@@ -24,13 +24,13 @@
         "@testing-library/jest-dom": "^8.0.0",
         "@testing-library/svelte": "^5.4.2",
         "@vitest/ui": "^5.1.2",
-        "jsdom": "^31.0.1",
+        "jsdom": "^31.2.0",
         "minizinc": "^4.6.0",
         "prettier": "^3.10.2",
         "prettier-plugin-svelte": "^4.2.0",
-        "sass": "^1.108.2",
+        "sass": "^1.109.0",
         "svelte": "^5.60.2",
-        "vite": "^8.4.1",
+        "vite": "^8.4.2",
         "vitest": "^5.0.0"
     },
     "dependencies": {
